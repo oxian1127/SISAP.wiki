@@ -1,0 +1,1 @@
+Bienvenidos al proyecto SISAP, sistema de información para la selección y asignación de practicas profesionales, en la Corporación Universitaria del Caribe CECAR.
